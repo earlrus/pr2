@@ -1,43 +1,42 @@
 //before sending the data if u want to completly remove the object property or change the value
 
-// let person = {
-//   name: "aman",
-//   age: 20,
-//   hobby: ["travelling", "observing"],
-// };
-// person.toJSON = function () {
-//   delete this.hobby;
-//   this.age = 18;
-//   return this;
-// };
+let person = {
+  name: "aman",
+  age: 20,
+  hobby: ["travelling", "observing"],
+};
+person.toJSON = function () {
+  delete this.hobby;
+  this.age = 18;
+  return this;
+};
 
-// console.log(JSON.stringify(person));
+console.log(JSON.stringify(person));
 
-//example of class
-// class s3 {
-//   constructor(person) {
-//     this.person = person;
-//   }
-//   getDetails() {
-//     console.log(this.person);
-//   }
-// }
+// example of class
 
-// let a1 = new s3({ name: "aman", age: 18 });
-// a1.getDetails();
+class s3 {
+  constructor(person) {
+    this.person = person;
+  }
+  getDetails() {
+    console.log(this.person);
+  }
+}
 
-// let test = (x) => (y) => console.log(`${x} ${y}`);
+let a1 = new s3({ name: "aman", age: 18 });
+a1.getDetails();
 
-// let greet = test("Hello");
-// greet("Aman");
+let test = (x) => (y) => console.log(`${x} ${y}`);
 
-// const props = ["name", "age"];
-// const value = ["aman", 18];
+let greet = test("Hello");
+greet("Aman");
 
-// let res = props.map((p, i) => {
-//   return {
-//     [p]: value[i],
-//   };
-// });
+const props = ["name", "age"];
+const value = ["aman", 14];
 
-// console.log(res);
+let res = props.map((p, i) => {
+  return {
+    [p]: value[i],
+  };
+});

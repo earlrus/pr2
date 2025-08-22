@@ -30,22 +30,22 @@
 // }
 // Res();
 
-async function test1() {
-  return new Promise((res, rej) => setTimeout(() => res("hello aman"), [2000]));
-}
+// async function test1() {
+//   return new Promise((res, rej) => setTimeout(() => res("hello aman"), [4000]));
+// }
 
-function test3() {
-  return "Hi- Croco";
-}
+// function test3() {
+//   return "Hi- Croco";
+// }
 
-async function test2() {
-  let obj = {};
-  obj.msg1 = await test1();
-  obj.msg2 = test3();
-  return obj;
-}
+// async function test2() {
+//   let obj = {};
+//   obj.msg1 = await test1();
+//   obj.msg2 = test3();
+//   return obj;
+// }
 
-(async function () {
-  let res = await test2();
-  console.log(res);
-})();
+// (async function () {
+//   let res = await test2();
+//   console.log(res);
+// })();

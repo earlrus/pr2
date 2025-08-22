@@ -7,9 +7,11 @@ function ingredients(nbPerson, arr1) {
     let val = arr1[i].split(" ");
     let n = val.splice(0, 1) * nbPerson;
     val.unshift(n);
+
     let newVal = val.toString().replaceAll(",", " ");
     arr2.push(newVal);
   }
+  console.log(arr2);
 }
 
 ingredients(5, arr1);

@@ -26,4 +26,4 @@ fun1();
 
 setTimeout(() => {
   controller.abort();
-}, 3000);
+}, 6000);
